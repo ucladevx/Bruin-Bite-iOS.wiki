@@ -4,6 +4,12 @@ User Flow
 
 *   Sign up 
 *   Make user profile
+    *   Name
+    *   Short-bio 
+    *   Dietary restrictions
+    *   Year
+    *   Major
+    *   Favorites (stored when users click favorite on a food item)
 *   Choose a dining hall and meal period
 *   Match screen -> Match me!
     *   Select time, pref dining hall
