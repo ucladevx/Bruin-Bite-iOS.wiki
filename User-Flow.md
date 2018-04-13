@@ -5,6 +5,7 @@ User Flow
 *   Sign up 
 *   Make user profile
     *   Name
+    *   Email Id
     *   Short-bio 
     *   Dietary restrictions
     *   Year
