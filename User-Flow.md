@@ -13,7 +13,7 @@ User Flow
     *   Favorites (stored when users click favorite on a food item)
 *   Choose a dining hall and meal period
 *   Match screen -> Match me!
-    *   Select time, pref dining hall
+    *   Select time (must be at least 20 mins away), pref dining hall. The user will have an option to choose multiple time slots, in which case we will make sure the first one is at least 20 mins away from the current time. Also, need to ensure that we only show the times when the selected dining hall is actually open.
     *   Searching
         *   -> found match right away!
             *   take them to the messaging feature and follow the steps above
@@ -22,7 +22,7 @@ User Flow
             *   Chatbot introductions
             *   Turn over to users to confirm with each other the meet up details
         *   -> time's out!
-            *   haven't found match w/i 20 min of selected time
+            *   haven't found match with < 15 mins remaining to the selected time. Notify the user.
 *   Feedback
     *   Did your match show up?
     *   Did you enjoy your meal?
