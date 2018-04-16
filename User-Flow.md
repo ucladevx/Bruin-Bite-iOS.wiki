@@ -10,7 +10,7 @@ User Flow
     *   Dietary restrictions
     *   Year
     *   Major
-    *   Favorites (stored when users click favorite on a food item)
+    *   Favorites (stored when users click favorite on a food item) [NOT RN]
 *   Choose a dining hall and meal period
 *   Match screen -> Match me!
     *   Select time (must be at least 20 mins away), pref dining hall. The user will have an option to choose multiple time slots, in which case we will make sure the first one is at least 20 mins away from the current time. Also, need to ensure that we only show the times when the selected dining hall is actually open.
