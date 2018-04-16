@@ -1,0 +1,9 @@
+Welcome to the uclaeats-ios wiki!
+
+Some style guide for working together!
+
+New features (i.e. new tasks you are assigned)
+  feature/"name of feature"
+
+Bugs
+  create isse
